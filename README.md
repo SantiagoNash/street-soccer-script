@@ -1,6 +1,6 @@
 ![Street Soccer Pro](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Street Soccer Pro v2.7.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Street Soccer Pro v2.7.6 (`https://climodo.com/r/street-soccer-script`)**](https://climodo.com/r/street-soccer-script)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -93,3 +93,8 @@ street-soccer-script/
 ## Reference Tags & Search Index
 
 `street soccer` · `street soccer script` · `street soccer v2.7.6` · `street soccer windows 11` · `street soccer x64` · `street soccer download` · `street soccer github` · `street soccer 2026` · `street soccer portable` · `street soccer setup` · `street soccer config` · `street soccer release`
+
+
+---
+### Search Queries & Indexed Tags
+`street soccer pro script` · `street soccer pro cheat` · `street soccer pro cheats` · `street soccer pro hack` · `street soccer pro executor` · `street soccer pro keyless` · `street soccer pro auto farm` · `street soccer pro esp` · `street soccer pro aimbot` · `street soccer pro mod menu` · `street soccer pro download` · `street soccer pro 2026`
